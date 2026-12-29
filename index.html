@@ -1,51 +1,47 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de-CH">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MB</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f6f7f4;
-      --text: #1c2420;
-      --muted: #56625b;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #141916;
-        --text: #e8ede9;
-        --muted: #9aa79f;
-      }
-    }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      align-content: center;
-      padding: 2rem clamp(1.25rem, 8vw, 7rem);
-      box-sizing: border-box;
-      background: var(--bg);
-      color: var(--text);
-      font: 1.125rem/1.6 system-ui, sans-serif;
-    }
-    h1 {
-      margin: 0 0 1rem;
-      font-size: clamp(4rem, 18vw, 11rem);
-      line-height: 0.9;
-      letter-spacing: -0.04em;
-    }
-    p {
-      margin: 0;
-      max-width: 36rem;
-      color: var(--muted);
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
+  <script src="seite.js" defer></script>
 </head>
 <body>
+  <header class="kopf">
+    <h1 id="name"></h1>
+    <p id="kurztext" class="kurztext" hidden></p>
+    <ul id="links" class="links" hidden></ul>
+  </header>
+
   <main>
-    <h1>MB</h1>
-    <p>This page is just getting started. Check back soon.</p>
+    <p id="hinweis" class="hinweis" hidden></p>
+    <noscript><p class="hinweis">Bitte aktiviere JavaScript, um diese Seite zu sehen.</p></noscript>
+
+    <section id="ueberMich" hidden>
+      <h2>Über mich</h2>
+      <p class="fliesstext"></p>
+    </section>
+
+    <section id="staerken" hidden>
+      <h2>Das kann ich gut</h2>
+      <ul class="eintraege"></ul>
+    </section>
+
+    <section id="projekte" hidden>
+      <h2>Projekte</h2>
+      <ul class="eintraege"></ul>
+    </section>
+
+    <section id="zertifikate" hidden>
+      <h2>Zertifikate</h2>
+      <ul class="eintraege"></ul>
+    </section>
+
+    <section id="auszeichnungen" hidden>
+      <h2>Auszeichnungen</h2>
+      <ul class="eintraege"></ul>
+    </section>
   </main>
 </body>
 </html>

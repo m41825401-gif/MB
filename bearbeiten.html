@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Seite bearbeiten</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="bearbeiten.css">
+  <script src="bearbeiten.js" defer></script>
+</head>
+<body>
+  <header>
+    <p><a href="./">Zur Seite</a></p>
+    <h1>Seite bearbeiten</h1>
+    <p class="fliesstext">Fülle aus, was du zeigen willst. Leere Bereiche erscheinen nicht auf der Seite. Schreib keine Adresse, Telefonnummer oder dein Geburtsdatum hinein, denn die Seite ist öffentlich.</p>
+  </header>
+
+  <p id="meldung" class="meldung" role="status" hidden></p>
+
+  <form id="formular" hidden>
+    <section>
+      <h2>Über dich</h2>
+      <div class="felder">
+        <label>Name
+          <input name="name" autocomplete="off">
+        </label>
+        <label>Ein Satz über dich
+          <input name="kurztext" autocomplete="off" placeholder="z. B. Ich programmiere gern und suche eine Schnupperlehre als Informatiker/in.">
+        </label>
+        <label>Über mich
+          <textarea name="ueberMich" rows="5" placeholder="Wer bist du, was machst du gern, was interessiert dich?"></textarea>
+        </label>
+      </div>
+    </section>
+  </form>
+
+  <section id="speichern" class="speichern" hidden>
+    <h2>Speichern</h2>
+    <ol>
+      <li><button type="button" id="kopieren" class="haupt">Inhalt kopieren</button></li>
+      <li><a href="https://github.com/m41825401-gif/MB/edit/main/inhalt.json" target="_blank" rel="noopener">inhalt.json auf GitHub öffnen</a></li>
+      <li>Dort alles markieren (Ctrl+A oder Cmd+A), einfügen und auf «Commit changes» klicken.</li>
+    </ol>
+    <p id="kopiert" class="neben" role="status"></p>
+    <textarea id="ausgabe" rows="8" readonly hidden aria-label="Inhalt zum Kopieren"></textarea>
+  </section>
+</body>
+</html>
