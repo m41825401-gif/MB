@@ -1,51 +1,115 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de-CH">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MB</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f6f7f4;
-      --text: #1c2420;
-      --muted: #56625b;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #141916;
-        --text: #e8ede9;
-        --muted: #9aa79f;
-      }
-    }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      align-content: center;
-      padding: 2rem clamp(1.25rem, 8vw, 7rem);
-      box-sizing: border-box;
-      background: var(--bg);
-      color: var(--text);
-      font: 1.125rem/1.6 system-ui, sans-serif;
-    }
-    h1 {
-      margin: 0 0 1rem;
-      font-size: clamp(4rem, 18vw, 11rem);
-      line-height: 0.9;
-      letter-spacing: -0.04em;
-    }
-    p {
-      margin: 0;
-      max-width: 36rem;
-      color: var(--muted);
-    }
-  </style>
+  <!-- Sicherheit: Die Seite darf nur eigene Bilder, Schriften und Stile laden.
+       Skripte, Formulare, eingebettete Seiten und fremde Server sind gesperrt. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <!-- Beim Klick auf einen Link erfährt die andere Seite nicht, woher der Besuch kommt. -->
+  <meta name="referrer" content="no-referrer">
+  <title>Bewerbung Schnupperlehre</title>
+  <meta name="description" content="Bewerbung für eine Schnupperlehre in der Schweiz.">
+  <!-- Suchmaschinen sollen die Seite nicht anzeigen. Wer den Link hat, sieht sie normal. -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="bilder/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Alles in <mark>…</mark> ist noch ein Platzhalter und leuchtet auf der Seite gelb.
+       Text ersetzen und <mark> und </mark> löschen. -->
+
+  <header class="band rot">
+    <nav aria-label="Seite">
+      <a href="#projekt">Projekt</a>
+      <a href="#ich">Über mich</a>
+      <a href="#schnuppern">Schnuppern</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="start">
+      <div class="start-text">
+        <h1>Guten Tag, ich bin <mark>Vorname</mark>.</h1>
+        <p class="gross">Ich suche eine Schnupperlehre als <mark>Wunschberuf</mark>.</p>
+        <p><a class="knopf" href="#kontakt">Kontakt aufnehmen</a></p>
+      </div>
+      <div class="telefon">
+        <img src="bilder/koffein-app.webp" width="780" height="1600"
+          alt="Meine Koffein-App auf dem Handy: 95 mg heute, darunter vier Getränke zum Antippen.">
+      </div>
+    </div>
+  </header>
+
   <main>
-    <h1>MB</h1>
-    <p>This page is just getting started. Check back soon.</p>
+    <section class="band schwarz" aria-label="Kurz gesagt">
+      <dl class="fakten">
+        <div><dt>Schule</dt><dd><mark>Klasse und Stufe</mark></dd></div>
+        <div><dt>Region</dt><dd><mark>Region oder Kanton</mark></dd></div>
+        <div><dt>Schnuppern ab</dt><dd><mark>Datum</mark></dd></div>
+        <div><dt>Lehrbeginn</dt><dd><mark>Sommer und Jahr</mark></dd></div>
+      </dl>
+    </section>
+
+    <section class="band" id="projekt">
+      <h2>Mein Projekt: eine App, die Koffein zählt</h2>
+      <p class="lead">Man tippt auf ein Getränk und sieht sofort, wie viel Koffein man heute schon hatte und wie viel bis zur eigenen Tageslimite bleibt.</p>
+      <div class="spalten drei">
+        <div>
+          <h3>Das kann sie</h3>
+          <p>Vier Getränke zum Antippen, eine Limite, die man selbst einstellt, und eine Liste des Tages. Falsch getippt? Der Eintrag lässt sich wieder entfernen.</p>
+        </div>
+        <div>
+          <h3>So funktioniert sie</h3>
+          <p>Sie besteht aus HTML, CSS und JavaScript. Sie läuft auf iPhone und PC, auch ohne Internet. Die Einträge bleiben auf dem eigenen Gerät.</p>
+        </div>
+        <div>
+          <h3>So ist sie entstanden</h3>
+          <p>Die Idee ist von mir. Den Code habe ich mit dem KI-Assistenten Claude erstellt. <mark>Was hast du selbst entschieden, geändert oder dabei gelernt?</mark></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band grau" id="ich">
+      <div class="spalten zwei">
+        <div>
+          <h2>Über mich</h2>
+          <p><mark>Zwei bis drei Sätze: Was machst du gerne? Was kannst du gut? Am besten mit einem Beispiel aus der Schule oder Freizeit.</mark></p>
+        </div>
+        <div>
+          <h2>Warum dieser Beruf</h2>
+          <p><mark>Zwei bis drei Sätze: Was interessiert dich an diesem Beruf? Wie bist du darauf gekommen?</mark></p>
+        </div>
+      </div>
+      <dl class="liste">
+        <div><dt>Lieblingsfächer</dt><dd><mark>zwei oder drei Fächer</mark></dd></div>
+        <div><dt>Sprachen</dt><dd><mark>Sprachen und wie gut du sie kannst</mark></dd></div>
+        <div><dt>Freizeit</dt><dd><mark>Hobbys, Verein, Nebenjob</mark></dd></div>
+      </dl>
+    </section>
+
+    <section class="band" id="schnuppern">
+      <h2>Was ich beim Schnuppern sehen möchte</h2>
+      <div class="spalten drei">
+        <div>
+          <h3>Den Alltag</h3>
+          <p>Wie ein normaler Arbeitstag aussieht und welche Aufgaben Lernende bei Ihnen übernehmen.</p>
+        </div>
+        <div>
+          <h3>Die Arbeit</h3>
+          <p>Ich möchte nicht nur zuschauen, sondern selbst etwas ausprobieren und eine Rückmeldung dazu bekommen.</p>
+        </div>
+        <div>
+          <h3>Das Team</h3>
+          <p>Wie Sie zusammenarbeiten und was Ihnen bei Lernenden wichtig ist.</p>
+        </div>
+      </div>
+      <p class="termin"><strong>Möglich für mich:</strong> <mark>Schulferien oder Daten, Anzahl Tage</mark></p>
+    </section>
   </main>
+
+  <footer class="band rot" id="kontakt">
+    <h2>Ich freue mich auf Ihre Nachricht</h2>
+    <p class="gross"><mark>deine E-Mail-Adresse</mark></p>
+    <p>Lebenslauf und Zeugnisse finden Sie in meiner Bewerbung oder ich sende sie Ihnen gerne zu.</p>
+  </footer>
 </body>
 </html>
